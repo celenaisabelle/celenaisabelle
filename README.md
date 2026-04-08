@@ -1,13 +1,7 @@
 ## Hi there 👋
 
-- 🔭 I’m currently working on completing my B.A. in Computer Science.
-- 🌱 I’m currently learning Java.
-- 👯 I’m looking to collaborate on web-site development for now.
-- 🤔 I’m looking for help with back-end development.
-- 💬 Ask me about my race car.
-- 📫 How to reach me: pending.
-- 😄 Pronouns: she/her
-- ⚡ Fun fact: I'm into Japanese car culture and organized drifting.
+- 🔭 B.A. in Computer Science (April 2026)
+- ⚡ JavaScript, React.js, PHP, MySQL, Flask, Python, Java, C, C++
 
 <!--
 **celenaisabelle/celenaisabelle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
