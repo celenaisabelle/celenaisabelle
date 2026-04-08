@@ -2,6 +2,7 @@
 
 - 🔭 B.A. in Computer Science (April 2026)
 - ⚡ JavaScript, React.js, PHP, MySQL, Flask, Python, Java, C, C++
+- 🌱 Git version control
 
 <!--
 **celenaisabelle/celenaisabelle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
