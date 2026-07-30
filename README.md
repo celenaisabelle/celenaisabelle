@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-- 🔭 B.A. in Computer Science (April 2026)
+- 🔭 B.A. in Computer Science
 - ⚡ JavaScript, React.js, PHP, MySQL, Flask, Python, Java, C, C++
 - 🌱 Git version control
 
