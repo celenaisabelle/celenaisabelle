@@ -1,6 +1,7 @@
 ## Hi there 👋
 
 - 🔭 B.A. in Computer Science
+- 🎓 Florida International University Alumni
 - ⚡ JavaScript, React.js, PHP, MySQL, Flask, Python, Java, C, C++
 - 🌱 Git version control
 
